@@ -1,0 +1,16 @@
+langgraph
+langchain_openai
+dotenv
+pymongo 
+python-dotenv 
+langchain-openai 
+langchain-core
+privy-client
+solana
+solders
+pymongo
+boto3
+chromadb
+sentence_transformers
+motor
+redis
